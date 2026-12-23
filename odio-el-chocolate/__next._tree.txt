@@ -1,10 +1,11 @@
-:HL["/_next/static/css/a46c6e9501e1cd19.css","style"]
+:HL["/_next/static/css/49179d93b46c6062.css","style"]
 :HL["/_next/static/css/bb3aed137ab73ac4.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap","style"]
 :HL["/home-is-where-he-is-logo.webp","image"]
 :HL["/cobb-can-move.webp","image"]
 :HL["/kingdom-of-marionettes.webp","image"]
 :HL["/jackpot-crash-course-logo.webp","image"]
+:HL["/homeiswhereheis-the-last-elevator-cover.webp","image"]
 :HL["/human-expenditure-program-bloodmoney-2-0.webp","image"]
 :HL["/suzy-says-logo.webp","image"]
 :HL["/tadcdatingsim-1.webp","image"]
@@ -24,4 +25,4 @@
 :HL["/best-friends-for-dinner-cover.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"odio-el-chocolate","h":96,"c":"$Q2"}]]
-0:{"b":"gNLXGEx6Vl2MEdBTA-P3G","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"u061gbk_zQTqcOGmUYSib","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
